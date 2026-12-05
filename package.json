@@ -1,0 +1,22 @@
+{
+  "name": "nikhil-raj-portfolio",
+  "version": "1.0.0",
+  "description": "Nikhil Raj interactive portfolio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "webgl",
+    "threejs",
+    "nextjs"
+  ],
+  "author": "Nikhil Raj",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^10.2.1",
+    "three": "^0.187.0"
+  }
+}
