@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "server.js": {
+      "includeFiles": "{_next/**,en/**,fonts/**,icons/**,images/**,models/**,sounds/**,en.html,index.html,nik-footer.js,favicon.ico,favicon.svg}"
+    }
+  }
+}
