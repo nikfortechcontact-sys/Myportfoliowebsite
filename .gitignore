@@ -8,4 +8,5 @@ node_modules/
 
 # Logs & temp
 *.log
+*.bak
 npm-debug.log*
